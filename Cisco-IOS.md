@@ -1,5 +1,5 @@
 # Navigating 
-**enable**: <br />
+**enable**: Enables privileged mode <br />
 **configure**: starts the configuration terminal <br />
 **interface FastEthernet 0/#**: configure a port <br />
 **interface range FastEthernet 0/#-#**: configure multiple ports range<br />
