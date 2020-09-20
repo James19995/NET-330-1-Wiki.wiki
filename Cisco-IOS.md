@@ -10,7 +10,7 @@
 **switchport access vlan #**: sets the port(s) to use the listed vlan <br />
 **switchport mode trunk**: sets the port(s) to trunk <br />
 **ip address {x.x.x.x} {255.x.x.x}**: sets IP and subnet for active vlan <br />
-
+**ip helper-address {x.x.x.x}**: sets the path to the dhcp server <br />
 # Other
 **copy running-config startup-config**: saves your work<br />
 **ip routing**: turns on routing on multilayer switches<br />
