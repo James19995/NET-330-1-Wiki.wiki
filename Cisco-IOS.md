@@ -12,7 +12,7 @@
 **ip address {x.x.x.x} {255.x.x.x}**: sets IP and subnet for active vlan <br />
 **ip helper-address {x.x.x.x}**: sets the path to the dhcp server <br />
 
-# Setting up NAT/Static routs
+# Setting up NAT/PAT and Static routs
 **ip route {x.x.x.x} {255.x.x.x} {y.y.y.y}**: send traffic from ip-x to ip-y <br />
 **ip nat inside**: sets the active port to be the internal network (LAN) <br />
 **ip nat outside**: sets the active port  to be the outbound port (WAN) <br />
