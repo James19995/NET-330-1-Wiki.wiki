@@ -16,7 +16,7 @@
 **ip route {x.x.x.x} {255.x.x.x} {y.y.y.y}**: send traffic from ip-x to ip-y <br />
 **ip nat inside**: sets the active port to be the internal network (LAN) <br />
 **ip nat outside**: sets the active port  to be the outbound port (WAN) <br />
-**ip nat inside source static {x.x.x.x} {y.y.y.y}**: sets ip-y to be the static NAT address for ip-x <br />
+**ip nat inside source static {x.x.x.x} {y.y.y.y}**: sets to direct traffic addressed to ip-y to go to ip-x <br />
 
 # Other
 **copy running-config startup-config**: saves your work<br />
