@@ -17,6 +17,10 @@
 **ip nat inside**: sets the active port to be the internal network (LAN) <br />
 **ip nat outside**: sets the active port  to be the outbound port (WAN) <br />
 **ip nat inside source static {x.x.x.x} {y.y.y.y}**: sets to direct traffic addressed to ip-y to go to ip-x <br />
+**ip nat pool {name} {x.x.x.x} {y.y.y.y} netmask {255.x.x.x}**: creates a pool of addresses from ip-x to ip-y that can be used for NAT  <br />
+**access-list {#} permit {x.x.x.x} {x.x.x.255}**: sets a limit on what IPs can use the NAT address pool <br />
+**ip nat inside source list {1} pool {name} overload**: combines the access list with our pool and overload sets the ip to be used by many clients <br />
+
 
 # Other
 **copy running-config startup-config**: saves your work<br />
