@@ -21,6 +21,9 @@
 **access-list {#} permit {x.x.x.x} {x.x.x.255}**: sets a limit on what IPs can use the NAT address pool <br />
 **ip nat inside source list {1} pool {name} overload**: combines the access list with our pool and overload sets the ip to be used by many clients <br />
 
+# Setting up OSPF
+**router ospf {#}**: opens configuration for OSPF instance #
+**network {x.x.x.x} {x.x.x.255} area {#}**: sets the network and wildcard then area for OSPF
 
 # Other
 **copy running-config startup-config**: saves your work<br />
