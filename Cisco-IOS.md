@@ -22,8 +22,12 @@
 **ip nat inside source list {1} pool {name} overload**: combines the access list with our pool and overload sets the ip to be used by many clients <br />
 
 # Setting up OSPF
-**router ospf {#}**: opens configuration for OSPF instance #
-**network {x.x.x.x} {x.x.x.255} area {#}**: sets the network and wildcard then area for OSPF
+**router ospf {#}**: opens configuration for OSPF instance # <br />
+**network {x.x.x.x} {x.x.x.255} area {#}**: sets the network and wildcard then area for OSPF <br />
+**ip ospf authentication-key {pass}**: sets a plain text OSPF password on the active interface <br />
+**ip ospf authentication**: sets the router to look for plain text OSPF auth on the active interface <br /> 
+**ip ospf message-digest-key {#} md5 {pass}**: sets the md5 message on the active interface <br />
+**ip ospf authentication message-digest**: sets the router to look for md5 auth on the active interface <br />
 
 # Other
 **copy running-config startup-config**: saves your work<br />
