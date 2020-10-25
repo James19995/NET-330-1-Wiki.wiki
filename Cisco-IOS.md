@@ -28,8 +28,13 @@
 **ip ospf authentication**: sets the router to look for plain text OSPF auth on the active interface <br /> 
 **ip ospf message-digest-key {#} md5 {pass}**: sets the md5 message on the active interface <br />
 **ip ospf authentication message-digest**: sets the router to look for md5 auth on the active interface <br />
+**default-information originate**: sets the router to share default gateway to other routers <br />
+
+#BGP
+**router bgp {#}**: opens BGP config
+**redistribute ospf 1**: shares the ospf 1 settings 
 
 # Other
 **copy running-config startup-config**: saves your work<br />
 **ip routing**: turns on routing on multilayer switches<br />
-
+**ip default-gateway {x.x.x.x}**: sets the default gateway on a router <br />
