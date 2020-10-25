@@ -30,9 +30,11 @@
 **ip ospf authentication message-digest**: sets the router to look for md5 auth on the active interface <br />
 **default-information originate**: sets the router to share default gateway to other routers <br />
 
-#BGP
-**router bgp {#}**: opens BGP config
-**redistribute ospf 1**: shares the ospf 1 settings 
+# BGP setup
+**router bgp {#}**: opens BGP config <br />
+**redistribute ospf 1**: shares the ospf 1 settings <br />
+**neighbor {x.x.x.x} remote-as {#}**: declares ip-x as a BGP neighbor at as-# <br />
+**network {x.x.x.x} mask {255.x.x.x}**: states the network on this as <br />
 
 # Other
 **copy running-config startup-config**: saves your work<br />
